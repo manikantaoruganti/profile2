@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manikanta Venkateswarlu Oruganti - Full Stack Developer & Competitive Programmer</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Manikanta Venkateswarlu Oruganti - Competitive Programmer with 5000+ problems solved, Full Stack Developer, and Software Engineer. Explore my projects, skills, and achievements.">
+    <meta name="keywords" content="Manikanta, Full Stack Developer, Competitive Programming, Software Engineer, React, JavaScript, Python, C++">
+    <meta name="author" content="Manikanta Venkateswarlu Oruganti">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Manikanta Venkateswarlu Oruganti - Full Stack Developer">
+    <meta property="og:description" content="Competitive Programmer with 5000+ problems solved, Full Stack Developer specializing in modern web technologies.">
+    <meta property="og:image" content="https://cdn.corenexis.com/view/2379697168">
+    <meta property="og:url" content="#">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Manikanta Venkateswarlu Oruganti - Full Stack Developer">
+    <meta name="twitter:description" content="Competitive Programmer with 5000+ problems solved, Full Stack Developer specializing in modern web technologies.">
+    <meta name="twitter:image" content="https://cdn.corenexis.com/view/2379697168">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Particle Background Canvas -->
+    <canvas id="particleCanvas"></canvas>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Manikanta</span>
+                <span class="logo-dot"></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Manikanta</span>
+                </h1>
+                <p class="hero-subtitle">Competitive Programmer & Full Stack Developer</p>
+                <p class="hero-description">
+                    Passionate about solving complex problems through code. 5000+ problems solved across multiple platforms with expertise in algorithms, data structures, and modern web development. Winner of 10+ hackathons with 4 languages mastered.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <span>Contact Me</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/manikantaoruganti" target="_blank" class="social-link" title="GitHub Profile">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/manikanta-venkateswarlu-oruganti-a897122a5" target="_blank" class="social-link" title="LinkedIn Profile">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:orugantimanikanta24@gmail.com" class="social-link" title="Email Me">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+917794099479" class="social-link" title="Call Me">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- <div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="image-container">
+                    <img src="https://cdn.corenexis.com/view/2379697168" alt="Manikanta Venkateswarlu Oruganti" class="profile-image">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+        </div> -->
+        <!-- <div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+    <div class="image-container">
+        <img src="./images/profile.jpg" alt="Manikanta Venkateswarlu Oruganti" class="profile-image">
+        <div class="image-glow"></div>
+    </div> 
+</div> -->
+<div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+  <div class="image-container">
+    <div class="circle-animation">
+      <img src="images/profile.jpg" alt="Manikanta Venkateswarlu Oruganti" class="profile-image">
+    </div>
+    <div class="image-glow"></div>
+  </div>
+</div>
+
+
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+    <!-- Hero Section
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Manikanta</span>
+                </h1>
+                <p class="hero-subtitle">Competitive Programmer & Full Stack Developer</p>
+                <p class="hero-description">
+                    Passionate about solving complex problems through code. 5000+ problems solved across multiple platforms with expertise in algorithms, data structures, and modern web development. Winner of 10+ hackathons with 4 languages mastered.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <span>Contact Me</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/manikantaoruganti" target="_blank" class="social-link" title="GitHub Profile">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/manikanta-venkateswarlu-oruganti-a897122a5" target="_blank" class="social-link" title="LinkedIn Profile">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:orugantimanikanta24@gmail.com" class="social-link" title="Email Me">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+917794099479" class="social-link" title="Call Me">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div> -->
+             <!-- </div>
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="image-container">
+                    <img src="https://cdn.corenexis.com/view/2379697168" alt="Manikanta Venkateswarlu Oruganti" class="profile-image">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div> -->
+        <!-- <div class="hero-social">
+    <a href="https://github.com/manikantaoruganti" target="_blank" class="social-link" title="GitHub Profile">
+        <i class="fab fa-github"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/manikanta-venkateswarlu-oruganti-a897122a5" target="_blank" class="social-link" title="LinkedIn Profile">
+        <i class="fab fa-linkedin"></i>
+    </a>
+    <a href="mailto:orugantimanikanta24@gmail.com" class="social-link" title="Email Me">
+        <i class="fas fa-envelope"></i>
+    </a>
+    <a href="tel:+917794099479" class="social-link" title="Call Me">
+        <i class="fas fa-phone"></i>
+    </a>
+</div> -->
+<!-- Hero Social Icons -->
+ <!-- Load Font Awesome before your icons -->
+<!-- Font Awesome CSS (must be before icons) -->
+
+
+<!-- Optional: Social icon styles -->
+
+
+<!-- Social icons -->
+
+<!-- <div class="hero-social">
+    <a href="https://github.com/manikantaoruganti" target="_blank" class="social-link" title="GitHub Profile">
+        <i class="fab fa-github"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/manikanta-venkateswarlu-oruganti-a897122a5" target="_blank" class="social-link" title="LinkedIn Profile">
+        <i class="fab fa-linkedin"></i>
+    </a>
+    <a href="mailto:orugantimanikanta24@gmail.com" class="social-link" title="Email Me">
+        <i class="fas fa-envelope"></i>
+    </a>
+    <a href="tel:+917794099479" class="social-link" title="Call Me">
+        <i class="fas fa-phone"></i>
+    </a>
+</div> -->
+<!-- Font Awesome CSS -->
+
+
+<!-- Social Icons -->
+
+<!-- <div class="hero-social">
+ </div>
+</section>
+ -->
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="glass-card">
+                        <h3>Professional Summary</h3>
+                        <p>Aspiring Software Development Engineer (SDE) with exceptional skills in C++, Java, Python, Rust, and JavaScript, combined with practical web development experience. Solved 5000+ competitive programming problems and built multiple real-world, production-ready software projects. Winner of 10+ hackathons and certified by major tech companies.</p>
+                        
+                        <div class="experience-item">
+                            <h4><i class="fas fa-briefcase"></i> Web Development Intern</h4>
+                            <p class="company">Technical Hub Pvt Ltd (May 2025 – June 2025)</p>
+                            <ul>
+                                <li>Developed responsive and interactive web applications using HTML, CSS, and JavaScript</li>
+                                <li>Integrated REST APIs for dynamic data handling and real-time features</li>
+                                <li>Improved UI/UX design for production-ready systems with modern frameworks</li>
+                                <li>Worked in an Agile team environment with daily stand-ups and sprint planning</li>
+                                <li>Delivered fully tested, maintainable code for enterprise-level client projects</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-education" data-aos="fade-left">
+                    <div class="glass-card">
+                        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <div class="education-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>B.Tech in Information Technology</h4>
+                                    <p class="institution">Aditya College of Engineering and Technology, Surampalem</p>
+                                    <p class="year">2027 • CGPA: 7.73/10</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Intermediate (MPC)</h4>
+                                    <p class="institution">Pragati Junior College, Peddapuram</p>
+                                    <p class="year">2023 • 91.9%</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>SSC</h4>
+                                    <p class="institution">Government High School, Katravulapalli</p>
+                                    <p class="year">2021 • 82%</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Technical Mastery</h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card">
+                        <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C++</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Rust</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card">
+                        <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML/CSS</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">React.js</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Node.js</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MongoDB</span>
+                                    <span class="skill-percentage">82%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="82"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git & Linux</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="90"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card">
+                        <h3><i class="fas fa-brain"></i> Core Expertise</h3>
+                        <div class="expertise-badges">
+                            <span class="badge">Data Structures & Algorithms</span>
+                            <span class="badge">Competitive Programming</span>
+                            <span class="badge">Problem Solving</span>
+                            <span class="badge">Software Optimization</span>
+                            <span class="badge">Full-Stack Development</span>
+                            <span class="badge">System Design</span>
+                            <span class="badge">Database Design</span>
+                            <span class="badge">API Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
+            <div class="project-filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="algorithm">Algorithms</button>
+                <button class="filter-btn" data-filter="compiler">Compilers</button>
+                <button class="filter-btn" data-filter="api">APIs</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="algorithm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://manikantaoruganti.github.io/Graph/" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/manikantaoruganti" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>GraphVerse - Algorithm Visualizer</h3>
+                            <p>Interactive graph algorithm visualizer with BFS/DFS animations, zoom, pan, and export capabilities. Perfect for learning graph theory with real-time step-by-step execution.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Canvas API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="compiler" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://manikantaoruganti.github.io/compiler/" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/manikantaoruganti" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Offline Multi-Language Compiler</h3>
+                            <p>Revolutionary offline compiler supporting C, C++, Java, Python, JavaScript using WebAssembly. Zero internet dependency after initial load with real-time compilation.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">WebAssembly</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">HTML5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web api" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-cloud-sun"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://manikantaoruganti.github.io/page/" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/manikantaoruganti" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Live Weather Intelligence App</h3>
+                            <p>Advanced weather application with geolocation tracking, 7-day forecasts, weather maps, and beautiful responsive UI with real-time data updates.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Weather API</span>
+                                <span class="tech-tag">Geolocation</span>
+                                <span class="tech-tag">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="400">
+                    <div class="glass-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/manikantaoruganti" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/manikantaoruganti" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>E-Commerce Platform</h3>
+                            <p>Full-featured e-commerce solution with user authentication, payment integration, inventory management, and admin dashboard with real-time analytics.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Payment APIs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- <div class="project-card" data-category="algorithm" data-aos="fade-up" data-aos-delay="500">
+                    <div class="glass-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/manikantaoruganti" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/manikantaoruganti" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>AI Pathfinding Visualizer</h3>
+                            <p>Advanced pathfinding algorithm visualizer featuring A*, Dijkstra, BFS, DFS with maze generation, obstacle placement, and step-by-step execution animation.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Canvas API</span>
+                                <span class="tech-tag">Algorithms</span>
+                                <span class="tech-tag">AI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Achievements & Stats</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="achievement-number" data-target="5000">0</div>
+                        <p>Problems Solved</p>
+                        <span class="achievement-desc">Across CodeChef, CodeForces, HackerRank, and LeetCode</span>
+                    </div>
+                </div>
+                
+                <div class="achievement-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="achievement-number" data-target="4">0</div>
+                        <p>Major Projects</p>
+                        <span class="achievement-desc">Production-ready applications with advanced features</span>
+                    </div>
+                </div>
+                
+                <div class="achievement-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="achievement-number" data-target="4">0</div>
+                        <p>Languages Mastered</p>
+                        <span class="achievement-desc">C++, Java, Python, JavaScript at expert level</span>
+                    </div>
+                </div>
+                
+                <div class="achievement-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="glass-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="achievement-number" data-target="10">0</div>
+                        <p>Hackathon participated </p>
+                        <span class="achievement-desc"> winner and finalist in competitive hackathons</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Professional Certifications</h2>
+            <div class="certifications-grid">
+                <div class="certification-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h4>Problem Solving (Intermediate)</h4>
+                        <p class="cert-issuer">HackerRank</p>
+                        <p class="cert-year">2024</p>
+                        <div class="cert-skills">
+                            <span class="skill-badge">Algorithms</span>
+                            <span class="skill-badge">Data Structures</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certification-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Data Science Fundamentals</h4>
+                        <p class="cert-issuer">HackerRank</p>
+                        <p class="cert-year">2024</p>
+                        <div class="cert-skills">
+                            <span class="skill-badge">Python</span>
+                            <span class="skill-badge">Analytics</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certification-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Cybersecurity Essentials</h4>
+                        <p class="cert-issuer">Cisco Networking Academy</p>
+                        <p class="cert-year">2024</p>
+                        <div class="cert-skills">
+                            <span class="skill-badge">Security</span>
+                            <span class="skill-badge">Networking</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certification-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="glass-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4>Red Hat System Administration</h4>
+                        <p class="cert-issuer">Red Hat</p>
+                        <p class="cert-year">2024</p>
+                        <div class="cert-skills">
+                            <span class="skill-badge">Linux</span>
+                            <span class="skill-badge">DevOps</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certification-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="glass-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h4>Full-Stack Development</h4>
+                        <p class="cert-issuer">Technical Hub Pvt Ltd</p>
+                        <p class="cert-year">2025</p>
+                        <div class="cert-skills">
+                            <span class="skill-badge">React</span>
+                            <span class="skill-badge">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certification-item" data-aos="fade-up" data-aos-delay="600">
+                    <div class="glass-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>Oracle Database Administration</h4>
+                        <p class="cert-issuer">Oracle Corporation</p>
+                        <p class="cert-year">2024</p>
+                        <div class="cert-skills">
+                            <span class="skill-badge">SQL</span>
+                            <span class="skill-badge">Database</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Let's Connect</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="glass-card">
+                        <h3>Get In Touch</h3>
+                        <p>I'm always interested in new opportunities, collaborations, and challenging projects. Whether you want to discuss a project, job opportunity, or just connect, feel free to reach out!</p>
+                        
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:orugantimanikanta24@gmail.com">orugantimanikanta24@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <a href="tel:+917794099479">+91 7794099479</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Andhra Pradesh, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <a href="https://github.com/manikantaoruganti" target="_blank" class="social-link" title="GitHub Profile">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/manikanta-venkateswarlu-oruganti-a897122a5" target="_blank" class="social-link" title="LinkedIn Profile">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="mailto:orugantimanikanta24@gmail.com" class="social-link" title="Email Me">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="tel:+917794099479" class="social-link" title="Call Me">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form" data-aos="fade-left">
+                    <form class="glass-card" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Manikanta Venkateswarlu Oruganti. All rights reserved.</p>
+                    <p>Designed and developed with <i class="fas fa-heart"></i> using modern web technologies.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/manikantaoruganti" target="_blank" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/manikanta-venkateswarlu-oruganti-a897122a5" target="_blank" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:orugantimanikanta24@gmail.com" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <button class="fab" id="scrollTopBtn" title="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
