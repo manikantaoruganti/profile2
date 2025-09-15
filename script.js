@@ -20,7 +20,7 @@ class Particle {
         this.originalSpeedY = this.speedY;
         this.color = this.getRandomColor();
         this.life = Math.random() * 200 + 200;
-        this.maxLife = this.life;
+        this.maxLife = this.life; 
         this.opacity = Math.random() * 0.8 + 0.2;
     }
     
